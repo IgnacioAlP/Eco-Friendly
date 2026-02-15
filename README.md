@@ -391,7 +391,7 @@ Si encuentras algún problema o tienes sugerencias, por favor:
 
 <div align="center">
 
-### 🌳 Hecho con 💚 para un mundo más sustentable 🌿
+### 🌳 Hecho con 💚 para un mundo más sostenible 🌿
 
 [![GitHub](https://img.shields.io/badge/GitHub-IgnacioAlP-181717?style=for-the-badge&logo=github)](https://github.com/IgnacioAlP)
 
