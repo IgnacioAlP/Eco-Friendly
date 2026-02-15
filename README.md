@@ -357,7 +357,7 @@ Para una mayor seguridad en producción, considera usar variables de entorno par
 
 ## 📄 Licencia
 
-Este proyecto está bajo la Licencia MIT. Consulta el archivo `LICENSE` para más detalles.
+Este proyecto no tiene una licencia especificada actualmente. Por favor, contacta al autor para obtener información sobre los términos de uso.
 
 ---
 
